@@ -1,0 +1,24 @@
+{
+  "title": "Cognitive Science and HCI of Visually Impaired Users: A Bayesian fNIRS Brain–Behavior Analysis",
+  "description": "Analysis code (R) for a study integrating cognitive-science measures (prefrontal-cortex activation recorded with fNIRS) with human–computer interaction (HCI) usability outcomes for a mobile government service application in visually impaired versus sighted users. Includes Bayesian brain–behavior correlation analysis (with and without covariate control) and linear mixed-effects models with covariate effect-size ranking.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "visually impaired",
+    "cognitive science",
+    "human-computer interaction",
+    "HCI",
+    "fNIRS",
+    "Bayesian analysis",
+    "usability",
+    "prefrontal cortex",
+    "accessibility"
+  ],
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "Hongik University"
+    }
+  ]
+}

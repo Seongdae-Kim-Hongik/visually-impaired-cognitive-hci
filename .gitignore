@@ -1,0 +1,16 @@
+# Local site-specific config containing participant identifiers — never commit
+config_local.R
+
+# Raw / identifiable data — never commit
+data/
+*.xlsx
+*.xls
+*.csv
+
+# Generated figures
+*.png
+
+# R session artifacts
+.Rhistory
+.RData
+.Rproj.user/
